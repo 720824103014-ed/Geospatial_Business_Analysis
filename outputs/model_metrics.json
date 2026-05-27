@@ -1,0 +1,12 @@
+{
+  "mae": 515285.2059061932,
+  "r2": 0.7479894175701429,
+  "feature_importance": {
+    "Population": 0.04680308406570646,
+    "Number_of_Customers": 0.8083882648314605,
+    "Existing_Store_Count": 0.019658238188851377,
+    "Competitor_Count": 0.03815359590976959,
+    "Demand_Score": 0.03661509910049543,
+    "Growth_Rate": 0.050381717903716594
+  }
+}
